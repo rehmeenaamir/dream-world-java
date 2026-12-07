@@ -59,7 +59,7 @@ A desktop game where you explore dreams through interactive stories, test your k
 ![Encyclopedia](encyclopedia.png)
 
 ### Profile
-![Profile](profile.png)
+![Profile](profile .png)
 ## About This Project
 
 I designed and built the game structure, screens, navigation, and profile saving myself. The story and quiz text was written with AI assistance.
