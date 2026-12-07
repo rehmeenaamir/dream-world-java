@@ -25,20 +25,41 @@ A desktop game where you explore dreams through interactive stories, test your k
 2. Open the project in NetBeans (or any Java IDE).
 3. Run the main class (`Game`).
 
+## Features
+
+- Sign up and log in, with player profiles saved to a file
+- Animated splash screen
+- Interactive dream stories where your choices earn symbols
+- 10-question symbol quiz with instant feedback and scoring
+- Searchable dream encyclopedia
+- Player profile with score and collected symbols
+- Custom themed interface
+
 ## Screenshots
 
-### Welcome Screen
+### Welcome
 ![Welcome](welcome.png)
 
+### Login
+![Login](login-screen.png)
+
 ### Main Menu
-![Menu](menu.png)
+![Main menu](main-menu.png)
 
-### Explore Stories
-![Explore](explore.png)
+### Explore Dreams
+![Explore dreams](explore.png)
 
-### Quiz
+### Dream Quiz
 ![Quiz](quiz.png)
 
+### Quiz Result
+![Quiz result](quiz-result.png)
+
+### Encyclopedia
+![Encyclopedia](encyclopedia.png)
+
+### Profile
+![Profile](profile.png)
 ## About This Project
 
 I designed and built the game structure, screens, navigation, and profile saving myself. The story and quiz text was written with AI assistance.
